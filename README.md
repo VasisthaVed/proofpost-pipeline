@@ -11,14 +11,12 @@
     <a href="#quickstart"><strong>Quickstart</strong></a> · 
     <a href="#architecture"><strong>Architecture</strong></a> · 
     <a href="#configuration"><strong>Configuration</strong></a> · 
-    <a href="./docs/old_docs/PUBLIC_ENGINEERING_PHILOSOPHY.md"><strong>Philosophy</strong></a> · 
-    <a href="./docs/ROADMAP.md"><strong>Roadmap</strong></a>
+    <a href="#roadmap"><strong>Roadmap</strong></a>
   </p>
   <p align="center">
     <img src="https://img.shields.io/badge/python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"/>
     <img src="https://img.shields.io/badge/SQLite-local--first-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
     <img src="https://img.shields.io/badge/status-V1.2-blue?style=flat-square" alt="Status"/>
-    <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"/>
     <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"/>
   </p>
 </p>
@@ -358,8 +356,6 @@ ProofPost V1 is a single-operator tool. These are known constraints, not bugs:
 | **V1.2 (Current)** | Hardened HMAC webhook security, AI model discovery auth fixes, DLQ atomic transactions, sanitized settings masking |
 | **V2.0** | Multi-platform orchestration, MCP integration, multi-user support |
 
-See the full [Roadmap](./docs/ROADMAP.md).
-
 ---
 
 ## Contributing
@@ -368,9 +364,14 @@ ProofPost uses an internal governance model to maintain system integrity:
 
 - **[Constitution](./docs/governance/constitution.md)** — Core invariants that must never be violated
 - **[System Rules](./docs/governance/system.md)** — Technical constraints for all contributors
-- **[Engineering Philosophy](./docs/PUBLIC_ENGINEERING_PHILOSOPHY.md)** — Why decisions were made the way they were
 
 Before contributing, read the Constitution. The most important rule: **nothing publishes without human approval.**
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE).
 
 ---
 
