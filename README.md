@@ -53,7 +53,7 @@ That's it. No autonomous posting. No background magic. You remain the editor and
 |---|---|
 | A local-first infrastructure tool | An autonomous AI agent |
 | A verification engine with human approval | A marketing automation bot |
-| A single-binary publishing pipeline | A SaaS platform or cloud service |
+| A local Python pipeline with SQLite storage | A SaaS platform or cloud service |
 | Grounded in source code and commit data | Generating content from thin air |
 
 ---
@@ -72,8 +72,8 @@ That's it. No autonomous posting. No background magic. You remain the editor and
 
 ```bash
 # Clone
-git clone https://github.com/VasisthaVed/ProofPost.git
-cd ProofPost
+git clone https://github.com/VasisthaVed/proofpost-pipeline.git
+cd proofpost-pipeline
 
 # Install dependencies
 pip install -r requirements.txt
